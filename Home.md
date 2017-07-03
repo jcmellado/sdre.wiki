@@ -17,4 +17,4 @@ Cada versión de los fuentes incluye una nueva característica. Y cada versión 
 
 * **[v0.2.0](https://github.com/jcmellado/sdre/wiki/v0.2.0)** Creación de modelo de dominio con Hibernate y Liquibase
 
-* **[v0.3.0](https://github.com/jcmellado/sdre/wiki/v0.3.0)** Creación de servicios REST con Spring Data REST
+* **[v0.3.0](https://github.com/jcmellado/sdre/wiki/v0.3.0)** Creación de servicios con Spring Data REST
